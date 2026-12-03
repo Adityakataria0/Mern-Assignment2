@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Information</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            padding: 20px;
+        }
+
+        .image {
+            width: 250px;
+        }
+
+        #price {
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        button {
+            padding: 8px;
+        }
+
+        @media (max-width: 600px) {
+            .image {
+                width: 200px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Product Information</h1>
+    </header>
+
+    <main>
+
+        <section>
+
+            <img class="image"
+                 src="https://media-ik.croma.com/Croma%20Assets/Communication/Headphones%20and%20Earphones/Images/316749_0_oPT3hFQDdU.png?updatedAt=1753957654373.jpg"
+                 alt="Headphones">
+
+            <h2>Wireless Headphones</h2>
+
+            <p>Good quality headphones for music and online classes.</p>
+
+            <p id="price">Price: ₹2499</p>
+
+            <h3>Features</h3>
+
+            <ul>
+                <li>Bluetooth</li>
+                <li>Long battery life</li>
+                <li>Built-in microphone</li>
+            </ul>
+
+            <section>
+                <h3>Category</h3>
+                <p>Electronics - Audio</p>
+            </section>
+
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" value="1" min="1">
+
+            <button onclick="calculate()">Calculate Price</button>
+
+            <p id="result"></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Product Information Page</p>
+    </footer>
+
+    <script>
+        function calculate() {
+            let quantity = document.getElementById("quantity").value;
+            let total = 2499 * quantity;
+
+            document.getElementById("result").innerHTML =
+                "Total Price: ₹" + total;
+        }
+    </script>
+
+</body>
+</html>
